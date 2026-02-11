@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>angeholic</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background-image: url("images/Sad.jpg");
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        font-family: 'Pacifico', cursive;
+        color: red;
+    }
+
+    /* Left center text */
+    .left-text {
+        position: absolute;
+        left: 40px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .left-text p {
+        font-size: 22px;
+        max-width: 420px;
+    }
+
+    /* Button container */
+    .button-container {
+        position: absolute;
+        bottom: 40px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 30px;
+    }
+
+    /* Bubble buttons */
+    .bubble-btn {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        text-decoration: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: transform 0.2s ease;
+        position: relative;
+        color: white;
+        font-size: 36px;
+    }
+
+    .bubble-btn:hover {
+        transform: scale(1.1);
+    }
+
+    .bubble-btn span {
+        z-index: 2;
+    }
+
+    /* White highlight */
+    .bubble-btn::before {
+        content: "";
+        position: absolute;
+        top: 15px;
+        right: 20px;
+        width: 30px;
+        height: 30px;
+        background: rgba(255, 255, 255, 0.7);
+        border-radius: 50%;
+    }
+
+    /* YES button style */
+    .bubble-btn.yes-btn {
+        background: radial-gradient(
+            circle at center,
+            rgba(255, 182, 193, 0.7),
+            rgba(255, 105, 180, 0.95)
+        );
+        box-shadow: 0 10px 25px rgba(255, 105, 180, 0.4);
+    }
+
+    /* NO button pink variant */
+    .bubble-btn.no-btn {
+        background: radial-gradient(
+            circle at center,
+            rgba(255, 150, 200, 0.7),
+            rgba(255, 90, 170, 0.95)
+        );
+        box-shadow: 0 10px 25px rgba(255, 90, 170, 0.4);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="left-text">
+    <p>Were you trying to click No? &lt;:</p>
+</div>
+
+<div class="button-container">
+    <a href="P5YES.html" class="bubble-btn yes-btn">
+        <span>Yes</span>
+    </a>
+
+    <a href="P6NO.html" class="bubble-btn no-btn">
+        <span>No</span>
+    </a>
+</div>
+
+</body>
+</html>

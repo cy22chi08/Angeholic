@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>angeholic</title>
+
+<!-- Handwritten Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background-image: url("images/Hi.jpg");
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        font-family: 'Pacifico', cursive;
+        color: red;
+    }
+
+    /* Left center text */
+    .left-text {
+        position: absolute;
+        left: 40px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .left-text h1 {
+        font-size: 46px;
+        margin-bottom: 12px;
+    }
+
+    .left-text p {
+        font-size: 22px;
+        max-width: 420px;
+        line-height: 1.4;
+        opacity: 0.95;
+    }
+
+    /* Bubble button */
+    .bubble-btn {
+        position: absolute;
+        bottom: 40px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        background: radial-gradient(
+            circle at center,
+            rgba(255, 182, 193, 0.7),
+            rgba(255, 105, 180, 0.95)
+        );
+        text-decoration: none;
+        box-shadow: 0 10px 25px rgba(255, 105, 180, 0.4);
+        transition: transform 0.2s ease;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .bubble-btn:hover {
+        transform: translateX(-50%) scale(1.1);
+    }
+
+    /* Arrow icon */
+    .bubble-btn span {
+        font-size: 48px;
+        color: white;
+        z-index: 2;
+    }
+
+    /* White highlight */
+    .bubble-btn::before {
+        content: "";
+        position: absolute;
+        top: 15px;
+        right: 20px;
+        width: 30px;
+        height: 30px;
+        background: rgba(255, 255, 255, 0.7);
+        border-radius: 50%;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="left-text">
+    <h1>Hi, Mahal</h1>
+    <p>So I'm having trouble deciding what we should do at Valentines</p>
+</div>
+
+<a href="P2.html" class="bubble-btn">
+    <span>→</span>
+</a>
+
+</body>
+</html>
